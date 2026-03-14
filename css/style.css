@@ -1,0 +1,30 @@
+body{
+font-family: 'Poppins', sans-serif;
+background:#f4f6f8;
+}
+
+.hero{
+background: linear-gradient(135deg,#6a11cb,#2575fc);
+color:white;
+padding:80px 0;
+}
+
+.profile-img{
+width:140px;
+border-radius:50%;
+border:5px solid white;
+}
+
+.skill-card{
+transition:0.3s;
+border:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.skill-card:hover{
+transform:translateY(-10px);
+}
+
+.contact-form{
+max-width:500px;
+}
